@@ -1,0 +1,25 @@
+{
+  "name": "Halo Bidan",
+  "short_name": "HaloBidan",
+  "description": "Portal layanan bidan dan pasien KIA Care.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui", "browser"],
+  "background_color": "#fff7fb",
+  "theme_color": "#ec1686",
+  "icons": [
+    {
+      "src": "/assets/img/pwa/halobidan-192-v3.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/pwa/halobidan-512-v3.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

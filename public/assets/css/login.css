@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background: #ea43b3;
+}
+
+.container {
+  max-width: 400px;
+  margin: auto;
+  padding: 20px;
+  background-color: #ea43b3;
+  border-radius: 25px;
+  text-align: center;
+  color: white;
+}
+
+.menu-icon {
+  font-size: 24px;
+  background: white;
+  color: #ea43b3;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  line-height: 50px;
+  text-align: center;
+  float: left;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 90px;
+  margin-bottom: 20px;
+  border-top: 2px solid white;
+  padding-top: 15px;
+}
+
+h1 span {
+  display: block;
+  font-weight: normal;
+}
+
+.illustration img {
+  width: 100%;
+  max-height: 260px;
+  object-fit: contain;
+  margin: 20px 0;
+}
+
+.form-box {
+  background: #f5b9f2;
+  border-radius: 40px;
+  padding: 30px 20px;
+  color: #7d1c4e;
+}
+
+.form-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input[type="tel"],
+input[type="password"] {
+  padding: 15px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  background: white;
+  color: #9c6e8a;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: #5a0e38;
+}
+
+.options a {
+  color: #5a0e38;
+  text-decoration: none;
+}
+
+button {
+  padding: 15px;
+  border: 2px solid black;
+  border-radius: 25px;
+  background: white;
+  color: black;
+  font-weight: bold;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.register-link {
+  margin-top: 15px;
+  color: #6b1b3f;
+}
+
+.register-link a {
+  color: #6b1b3f;
+  text-decoration: underline;
+  font-weight: bold;
+}

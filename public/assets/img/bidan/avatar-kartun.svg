@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+    <title id="title">Avatar bidan kartun</title>
+    <desc id="desc">Ilustrasi kartun bidan memakai hijab putih.</desc>
+    <defs>
+        <linearGradient id="bg" x1="32" x2="224" y1="24" y2="232" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#fff7fb"/>
+            <stop offset="1" stop-color="#ffe0f0"/>
+        </linearGradient>
+        <linearGradient id="hijab" x1="58" x2="205" y1="30" y2="244" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#ffffff"/>
+            <stop offset="1" stop-color="#edf4ff"/>
+        </linearGradient>
+        <linearGradient id="face" x1="93" x2="166" y1="74" y2="164" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#ffd7c7"/>
+            <stop offset="1" stop-color="#f4b89f"/>
+        </linearGradient>
+        <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+            <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#9f1239" flood-opacity=".14"/>
+        </filter>
+    </defs>
+
+    <rect width="256" height="256" rx="128" fill="url(#bg)"/>
+    <g filter="url(#shadow)">
+        <path d="M128 28c-42 0-78 33-78 88 0 41 13 86 27 111h102c17-31 27-72 27-111 0-55-36-88-78-88Z" fill="url(#hijab)"/>
+        <path d="M73 224c8-34 31-54 55-54s47 20 55 54H73Z" fill="#ffffff"/>
+        <path d="M90 111c0-31 17-53 38-53s38 22 38 53c0 36-17 62-38 62s-38-26-38-62Z" fill="url(#face)"/>
+        <path d="M88 112c3-28 17-52 40-52s37 24 40 52c-13-7-25-21-31-35-10 18-25 31-49 35Z" fill="#ffffff"/>
+        <path d="M82 125c5 41 23 64 46 64s41-23 46-64c11 23 13 67 5 99H77c-8-32-6-76 5-99Z" fill="#f8fbff"/>
+        <path d="M93 213c7-22 20-33 35-33s28 11 35 33H93Z" fill="#ff1493" opacity=".14"/>
+        <circle cx="113" cy="119" r="4" fill="#111827"/>
+        <circle cx="143" cy="119" r="4" fill="#111827"/>
+        <path d="M124 128c2 2 6 2 8 0" fill="none" stroke="#c67862" stroke-width="3" stroke-linecap="round"/>
+        <path d="M114 145c8 8 20 8 28 0" fill="none" stroke="#be185d" stroke-width="4" stroke-linecap="round"/>
+        <path d="M101 104c8-5 16-5 22-1" fill="none" stroke="#334155" stroke-width="4" stroke-linecap="round" opacity=".4"/>
+        <path d="M133 103c6-4 14-4 22 1" fill="none" stroke="#334155" stroke-width="4" stroke-linecap="round" opacity=".4"/>
+    </g>
+</svg>

@@ -1,0 +1,16 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    RewriteRule ^legacy_php - [F,L]
+    RewriteRule ^assets/php - [F,L]
+    RewriteRule ^public/assets/php - [F,L]
+
+    RewriteRule ^assets/(.*)$ public/assets/$1 [L,NC]
+    RewriteRule ^(css|js|build)/(.*)$ public/$1/$2 [L,NC]
+    RewriteRule ^manifest\.webmanifest$ public/manifest.webmanifest [L,NC]
+    RewriteRule ^favicon\.ico$ public/favicon.ico [L,NC]
+
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+</IfModule>

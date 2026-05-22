@@ -1,0 +1,285 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #4d0039;
+  padding-bottom: 80px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  background-color: #ec48c1;
+  color: white;
+}
+
+.profile-pic {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+.slider-section {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 16px;
+  z-index: -1;
+}
+
+.slider-container {
+  display: flex;
+  width: 300%;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slider-slide {
+  position: relative;
+  flex: 0 0 100%;
+}
+
+.slider-slide img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.slider-caption {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+  text-shadow: 0 0 5px rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+
+.slider-dots {
+  position: absolute;
+  bottom: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 3;
+}
+
+.slider-dots .dot {
+  width: 10px;
+  height: 10px;
+  background: white;
+  opacity: 0.5;
+  border-radius: 50%;
+  transition: all 0.3s;
+}
+
+.slider-dots .dot.active {
+  opacity: 1;
+  background: #fff;
+}
+
+.dots {
+  margin-top: 10px;
+}
+
+.dots span {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin: 0 3px;
+  background: #fff;
+  border-radius: 50%;
+}
+
+.menu-container {
+  margin-top: -45px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.menu-icons {
+  display: flex;
+  justify-content: space-around;
+  background-color: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.icon-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 80px;
+  text-align: center;
+}
+
+.icon-item img {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 6px;
+}
+
+.icon-item p {
+  font-size: 14px;
+  color: #660033;
+  margin: 0;
+  line-height: 1.2;
+}
+
+/* =========================
+   Section: Biodata & Menstruasi
+   ========================= */
+.biodata,
+.menstruasi {
+  margin: 20px;
+}
+
+.biodata h3,
+.menstruasi h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #700c40;
+  margin-bottom: 10px;
+}
+
+.biodata .data-grid,
+.menstruasi .data-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.biodata .data-grid > div,
+.menstruasi .data-grid > div {
+  background-color: #e4e9ff;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.biodata .data-grid > div:first-child strong,
+.biodata .data-grid > div:nth-child(2) strong,
+.biodata .data-grid > div:nth-child(3) strong,
+.biodata .data-grid > div:nth-child(4) strong,
+.biodata .data-grid > div:nth-child(5) strong,
+.biodata .data-grid > div:nth-child(6) strong,
+.biodata .data-grid > div:nth-child(7) strong,
+.biodata .data-grid > div:nth-child(8) strong,
+.menstruasi .data-grid > div strong {
+  font-weight: 600;
+  color: #1f1f1f;
+}
+
+/* Buat baris Alamat dan HPL full-width */
+.biodata .data-grid .full-width,
+.menstruasi .data-grid .full-width {
+  grid-column: 1 / -1;
+}
+
+/* ======= Section: Riwayat Kehamilan ======= */
+.kehamilan {
+  margin: 20px;
+}
+
+.kehamilan h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #700c40;
+  margin-bottom: 10px;
+}
+
+/* Pakai border-collapse separate dan vertical spacing */
+.kehamilan table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 8px; /* jarak antar baris */
+}
+
+/* Header tanpa border, dengan background */
+.kehamilan thead th {
+  background-color: #a5b4fc;
+  color: #1f1f1f;
+  font-weight: 600;
+  padding: 10px 6px;
+  border: none;
+  text-align: center;
+}
+
+/* Sel body tanpa border, dengan background */
+.kehamilan tbody td {
+  background-color: #e4e9ff;
+  padding: 12px 6px;
+  border: none;
+  text-align: center;
+}
+
+/* Rounded corners tiap row */
+.kehamilan tbody tr td:first-child {
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+.kehamilan tbody tr td:last-child {
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+/* “Selengkapnya...” */
+.kehamilan .selengkapnya {
+  text-align: right;
+  display: block;
+  margin-top: 6px;
+  font-weight: 600;
+  color: #7d1c3f;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #ec48c1;
+  padding: 10px 0;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  z-index: 100;
+}
+
+.bottom-nav a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.bottom-nav a img {
+  width: 32px;
+  height: 32px;
+}
+
+.bottom-nav a i {
+  width: 24px;
+  height: 24px;
+  margin-bottom: 4px;
+}
+
+.avatar {
+  border: 2px solid #ec48c1;
+  padding: 2px;
+  background-color: white;
+}
